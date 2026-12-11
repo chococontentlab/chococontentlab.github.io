@@ -576,3 +576,6 @@ details[open] .case-toggle::after{transform:translate(-50%,-50%) rotate(0deg)}
   .member-body{padding:0 0 20px 0}
   .member-body .member-bio{margin-bottom:10px}
 }
+
+.case-img{display:block;width:100%;max-width:1000px;height:auto;max-height:560px;object-fit:cover;border-radius:12px;margin:0 0 28px}
+@media (max-width:640px){.case-img{border-radius:8px;margin-bottom:14px;max-height:320px}}
